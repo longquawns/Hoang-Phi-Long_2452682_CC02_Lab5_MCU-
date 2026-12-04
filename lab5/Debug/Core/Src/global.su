@@ -1,0 +1,6 @@
+global.c:26:9:rx_buffer_has_data	4	static
+global.c:31:6:command_queue_init	4	static
+global.c:37:9:command_queue_is_empty	4	static
+global.c:42:9:command_queue_is_full	16	static
+global.c:48:9:command_queue_push	24	static
+global.c:60:9:command_queue_pop	16	static
